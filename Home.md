@@ -33,7 +33,7 @@ Backend:
 
 1. The logged in user can post a message (news or gossip). Post API can be used to post a message with a Authorized JWT and HTTP body with "message" property.
 
-**Frontend:**
+**Frontend:** - Youtube Link for Sprint 1 summary: https://youtu.be/Gzo_MphEFjE
 
 1. Created User Login and Registration System
 
