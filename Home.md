@@ -4,7 +4,7 @@ Welcome to the Gator-News wiki!
 
 This is a course project for Software Engineering (CEN5035). This project aims to build a Full Stack Web Application known as Gator News. This is a platform where students at University of Florida can interact with each other as well as know about ongoing events, activities which are taking place as part of the Campus. Students are free to follow each other and share stories and posts related to the University.
 
-**#Tech Stack Used:**
+**Tech Stack Used:**
 
 * Front End - React 
 * Back End - GoLang 
@@ -51,7 +51,7 @@ Backend:
 
 1. Designed a Modal for obtaining the Tweets of the User and displaying them as part of their Profile Feed.
 
-**#Team Members: **
+****Team Members: ****
 
 * Tejaswini Kumkum 
 * Alekhya Gollamudi 
