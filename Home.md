@@ -51,7 +51,7 @@ Backend:
 
 1. Designed a Modal for obtaining the Tweets of the User and displaying them as part of their Profile Feed.
 
-****Team Members: ****
+**Team Members**
 
 * Tejaswini Kumkum 
 * Alekhya Gollamudi 
