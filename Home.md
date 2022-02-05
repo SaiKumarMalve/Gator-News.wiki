@@ -11,6 +11,7 @@ This is a course project for Software Engineering (CEN5035). This project aims t
 * Databases - MongoDB
 
 **Frontend Demo:**
+https://youtu.be/Gzo_MphEFjE
 
 **Backend Demo:**
 
