@@ -24,7 +24,7 @@ https://youtu.be/Gzo_MphEFjE
 **Backend Demo:**
 https://youtu.be/aLl1goWGH6w
 
-Backend:
+**Backend:**
 1. Created a database on MongoDB and established the connection in the backend
 
 1. Hosted the backend APIs on https://gatornews.herokuapp.com/
@@ -41,7 +41,7 @@ Backend:
 
 1. The logged-in user can post a message (news or gossip). Post API can be used to post a message with an Authorized JWT and HTTP body with "message" property.
 
-**Frontend:** -
+**Frontend:**
 
 1. Created User Login and Registration System
 
