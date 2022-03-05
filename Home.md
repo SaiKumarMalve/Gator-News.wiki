@@ -62,11 +62,12 @@ https://youtu.be/aLl1goWGH6w
 **APIs' demonstration in Postman**
 
 [Gator-News APIs](https://github.com/SaiKumarMalve/Gator-News/blob/main/Postman/API_Testing_Postman.json) <br />
+
 **Sprint II Project Accomplishments:**
 
-Frontend Demo: https://youtu.be/Gzo_MphEFjE
+**Frontend Demo:** https://youtu.be/Gzo_MphEFjE
 
-Backend Demo: https://youtu.be/aLl1goWGH6w
+**Backend Demo:** https://youtu.be/aLl1goWGH6w
 
 **Backend:**
 1. Wrote unit test cases for the following packages:
@@ -78,6 +79,7 @@ Backend Demo: https://youtu.be/aLl1goWGH6w
 2. Built readPosts API which takes id and page as parameters to return all the posts on the user's feed. 
 3. To generate a build after every merge or commit to main branch an action was created with the code in go-build.yml
 4. The unit test cases written for the backend in Golang are located under Gator-News/UnitTests and to run the test cases after every commit to the main branch an action was created with the code in go-test.yml <br />
+
 **Documentation of API Services:**
 <details>
   <summary>Registration API</summary>
