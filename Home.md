@@ -227,7 +227,7 @@ https://youtu.be/aLl1goWGH6w
  
 </details>
 
-# Front End Sprint 2
+** Front End Sprint 2 **
 
 - Created a Modal to display Tweets by User under their Profile Page 
 
@@ -237,7 +237,7 @@ https://youtu.be/aLl1goWGH6w
 
 - Validation based on API Endpoint Payload and displaying appropriate Alert text for User Logged In Session 
 
-# Documentation for Cypress Testing:
+** Documentation for Cypress Testing **
 
 - Incorporated Cypress framework for Automation Testing to write tests for web development in React
   <details>
@@ -266,7 +266,7 @@ https://youtu.be/aLl1goWGH6w
 
     
 
-# Unit Testing using JEST for Front End:
+** Unit Testing using JEST for Front End **
 - Implemented Unit Test Cases using Jest for testing JavaScript code written as part of React framework . 
 
 - Test Cases are written for each of the below Components to test their functionality which is written as part of the “*.js” files as part of /sec/components/…”$ComponentName.test.js” <br />
