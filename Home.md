@@ -283,9 +283,12 @@ https://youtu.be/aLl1goWGH6w
 
 
 **Team Members**
-
+*Frontend:
+* Jayanth Atcha
 * Tejaswini Kumkum 
-* Alekhya Gollamudi 
-* Jayanth Atcha 
+*Backend:
 * Sai Kumar Malve
+* Alekhya Gollamudi  
+
+
 
