@@ -282,11 +282,11 @@ https://youtu.be/aLl1goWGH6w
 		- InfoUser Unit Test cases contains User Profile details Validation <br />
 
 
-**Team Members**
-*Frontend:
+**Team Members** 
+1. **Frontend**
 * Jayanth Atcha
-* Tejaswini Kumkum 
-*Backend:
+* Tejaswini Kumkum
+2. **Backend**
 * Sai Kumar Malve
 * Alekhya Gollamudi  
 
