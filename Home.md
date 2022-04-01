@@ -282,7 +282,7 @@ https://youtu.be/aLl1goWGH6w
 		- InfoUser Unit Test cases contains User Profile details Validation <br />
 
 
-**Sprint II Project Accomplishments:**
+**Sprint III Project Accomplishments:**
 
 **Frontend Demo:** https://www.youtube.com/watch?v=4HhCG85Rz2M
 
